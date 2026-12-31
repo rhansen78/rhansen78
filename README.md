@@ -10,7 +10,7 @@ Data specialist in Copenhagen by day, maker and tinkerer by night. I build small
 
 | Project | What it is | Stack |
 |---------|------------|-------|
-| 🦉 **[Spørg Uglen](https://github.com/rhansen78/spoerg-uglen)** | A Raspberry Pi owl with glowing eyes that teaches my 6-year-old the Danish alphabet by voice | Raspberry Pi · Python · Claude · ElevenLabs |
+| 🦉 **[Spørg Uglen](https://github.com/rhansen78/spoerg-uglen)** | A Raspberry Pi owl with glowing eyes that teaches my 5-year-old the Danish alphabet by voice | Raspberry Pi · Python · Claude · ElevenLabs |
 | 📺 **[Lull](https://github.com/lulltv/lull)** | A calm launcher for Android TV and Google TV, coming to Google Play in early 2027 · [lulltv.app](https://lulltv.app) | Kotlin · Jetpack Compose |
 | 🧾 **[freight-doc-extraction](https://github.com/rhansen78/freight-doc-extraction)** | Agentic invoice extraction with an evaluation harness that measures what a wrong posting costs, not field accuracy | Python · LLM evaluation |
 
