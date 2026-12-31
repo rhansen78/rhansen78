@@ -4,7 +4,7 @@ Data specialist in Copenhagen by day, maker and tinkerer by night. I build small
 
 - 🔭 Currently building **[Spørg Uglen](https://github.com/rhansen78/spoerg-uglen)**, a Danish-first AI learning owl for my kid
 - 🌱 Learning as I go: on-device AI, audio, electronics, Kotlin and Compose
-- 🧰 The day job feeds the night job: at UBsend I build agentic workflows for invoice extraction and validation
+- 🧰 The day job feeds the night job: I build agentic workflows for invoice extraction and validation
 
 ## What I'm building
 
