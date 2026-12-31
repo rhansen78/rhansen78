@@ -18,7 +18,7 @@ The finding from the last one still shapes how I build: fixing an ambiguous line
 
 ## Building in public
 
-Spørg Uglen is documented as it happens, wins and dead ends included. Milestones land as releases on [the repo](https://github.com/rhansen78/spoerg-uglen).
+Spørg Uglen is documented as it happens, wins and dead ends included. Milestones land as [releases](https://github.com/rhansen78/spoerg-uglen/releases) on the repo; the first one, [First light](https://github.com/rhansen78/spoerg-uglen/releases/tag/v0.1.0), is out.
 
 Most of my other repositories are private business and client work, so what's public here is the exception, not the volume.
 
