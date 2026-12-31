@@ -22,6 +22,12 @@ Spørg Uglen is documented as it happens, wins and dead ends included. Milestone
 
 Most of my other repositories are private business and client work, so what's public here is the exception, not the volume.
 
+## Background
+
+Currently at UBsend, where agents handle invoice extraction and validation across several million tracked parcels a month. Before that, platform engineering at ATP and six years of multi-country data operations, BI and governance at GSK and Haleon.
+
+**Python · agent orchestration · LLM evaluation · MCP · Prefect · data governance**
+
 ---
 
-Copenhagen 🇩🇰 · [LinkedIn](https://www.linkedin.com/in/hansen-rasmus)
+MSc Public Health (Epidemiology), University of Copenhagen · Copenhagen 🇩🇰 · [LinkedIn](https://www.linkedin.com/in/hansen-rasmus)
